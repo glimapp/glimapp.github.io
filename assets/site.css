@@ -30,7 +30,7 @@ p { text-wrap: pretty; max-width: 60ch; }
 .note, figcaption { font-size: 14px; color: var(--muted); }
 .note { margin: 8px 0; }
 .preview { margin: 0 0 68px; }
-.preview img, .demo img { width: 100%; height: auto; display: block; }
+.preview img, .preview video, .demo img { width: 100%; height: auto; display: block; }
 figcaption { margin-top: 12px; }
 .topics { padding: 0 0 70px; }
 .topic-list { list-style: none; margin: 0; padding: 0; }
